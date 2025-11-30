@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+# test: ../test/images
+
+nc: 2
+names: ['handwritten_circles', 'handwritten_x']
+
+roboflow:
+  workspace: worker-jjx4g
+  project: superbill-marks-1-h323s
+  version: 1
+  license: Private
+  url: https://app.roboflow.com/worker-jjx4g/superbill-marks-1-h323s/1

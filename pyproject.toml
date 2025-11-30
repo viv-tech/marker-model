@@ -1,0 +1,9 @@
+[project]
+name = "superbill-marks-1-v1i-yolov8"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ultralytics>=8.3.233",
+]
